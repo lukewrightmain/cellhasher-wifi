@@ -2,7 +2,7 @@
 
 Joins an Android phone to a WiFi network from your computer, over USB. Nobody has to touch the phone, so it also works for phones with a broken screen or no screen.
 
-**[Download the app](https://github.com/lukewrightmain/cellhasher-wifi/releases/latest)** (`cellhasher-wifi.apk`)
+**[Download the app](https://github.com/lukewrightmain/cellhasher-wifi/raw/main/cellhasher-wifi.apk)** (`cellhasher-wifi.apk`, version 1.2.0)
 
 It's made for Android 7 and newer and needs no root. It was tested on Android 9 and 14.
 
